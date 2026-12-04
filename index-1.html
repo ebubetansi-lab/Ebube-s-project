@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Software Engineering Group A | 100 Level Timetable</title>
+	<style>
+		body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; color: #20302b; background: #f4f8f5; }
+		header, footer { padding: 1.25rem; text-align: center; background: #145a32; color: white; }
+		nav { padding: .8rem; text-align: center; background: #e2eee6; }
+		nav a { margin: 0 .7rem; color: #145a32; font-weight: bold; }
+		main { max-width: 1000px; margin: 1.5rem auto; padding: 0 1rem; }
+		section { margin-bottom: 1.5rem; padding: 1rem; background: white; border-radius: 8px; }
+		.table-wrap { overflow-x: auto; }
+		table { width: 100%; border-collapse: collapse; min-width: 650px; }
+		caption { padding: .7rem; font-weight: bold; }
+		th, td { border: 1px solid #b8c9bd; padding: .65rem; text-align: left; }
+		th { background: #e2eee6; }
+		.note { color: #52635a; }
+	</style>
+</head>
+<body>
+	<h1>group 6</h1>
+	<header>
+		<h1>Software Engineering &mdash; Group A</h1>
+		<p>Babcock University &bull; 100 Level</p>
+	</header>
+
+	<nav aria-label="Page navigation">
+		<a href="#timetable">Timetable</a>
+		<a href="#courses">Courses</a>
+		<a href="#notes">Notes</a>
+	</nav>
+
+	<main>
+		<section id="timetable">
+			<h2>Weekly Timetable</h2>
+			<p class="note">Sample schedule &mdash; confirm venues and updates with the department.</p>
+			<div class="table-wrap">
+				<table>
+					<caption>Group A class schedule</caption>
+					<thead>
+						<tr><th scope="col">Day</th><th scope="col">8:00&ndash;10:00</th><th scope="col">10:00&ndash;12:00</th><th scope="col">12:00&ndash;1:00</th><th scope="col">1:00&ndash;3:00</th></tr>
+					</thead>
+					<tbody>
+						<tr><th scope="row">Monday</th><td>COS 101</td><td>MTH 101</td><td rowspan="5">Break &amp; lunch</td><td>GST 111</td></tr>
+						<tr><th scope="row">Tuesday</th><td>PHY 101</td><td>STA 111</td><td>COS 107 Lab</td></tr>
+						<tr><th scope="row">Wednesday</th><td>MTH 101 Tutorial</td><td>COS 101</td><td>PHY 101 Lab</td></tr>
+						<tr><th scope="row">Thursday</th><td>COS 107</td><td>GST 111</td><td>STA 111</td></tr>
+						<tr><th scope="row">Friday</th><td>PHY 101</td><td>Study / review</td><td>&mdash;</td></tr>
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+		<section id="courses">
+			<h2>Course List</h2>
+			<ul>
+				<li>COS 101 &mdash; Introduction to Computing</li>
+				<li>COS 107 &mdash; Foundations of Software Engineering</li>
+				<li>MTH 101 &mdash; General Mathematics</li>
+				<li>PHY 101 &mdash; General Physics</li>
+				<li>STA 111 &mdash; Introduction to Statistics</li>
+				<li>GST 111 &mdash; Communication in English</li>
+			</ul>
+		</section>
+
+		<section id="notes">
+			<h2>Class Notes</h2>
+			<ol>
+				<li>Arrive on time and check the course portal for announcements.</li>
+				<li>Bring required materials to practical sessions.</li>
+				<li>Use the break between 12:00 and 1:00 for lunch &amp; preparation.</li>
+			</ol>
+			<p>Remember: in HTML, write <code>&amp;lt;</code> for &lt; and <code>&amp;gt;</code> for &gt;.</p>
+		</section>
+	</main>
+
+	<footer>
+		<p>&copy; Software Engineering Group A &mdash; Babcock University</p>
+	</footer>
+</body>
+</html>
